@@ -20,10 +20,10 @@ A data science project analyzing over a century of mosquito surveillance records
 
 | File | Description |
 |------|-------------|
-| `242220011_Oche_Ike_Mosquito_Visualization_Project.ipynb` | Main analysis notebook |
+| `malaria_visualization.ipynb` | Main analysis notebook |
 | `Africa_Vectors_database_1898-2016.csv` | Primary dataset (13,464 records, 41 columns) |
 | `Africa Vectors database_1898-2016_key.pdf` | Column value labels / data dictionary |
-| `242220011 Malaria Mosquito Database (1898–2016).pdf` | Project report |
+| `Malaria_Mosquito_Database_1898-2016_Report.pdf` | Project report |
 | `readme.txt` | Original dataset documentation |
 
 ---
@@ -75,7 +75,7 @@ pip install pandas numpy matplotlib seaborn folium scikit-learn
 Open the notebook:
 
 ```bash
-jupyter notebook 242220011_Oche_Ike_Mosquito_Visualization_Project.ipynb
+jupyter notebook malaria_visualization.ipynb
 ```
 
 ---
@@ -86,10 +86,3 @@ Snow, Robert W. (2017). *A geo-coded inventory of anophelines in the Afrotropica
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).  
 Contact: rsnow@kemri-wellcome.org
-
----
-
-## Course
-
-CPE 812 – Advanced Machine Learning  
-Student ID: 242220011 | Oche Ike
